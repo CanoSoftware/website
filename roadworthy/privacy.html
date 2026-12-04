@@ -59,7 +59,7 @@ img{max-width:100%;height:auto;display:block;}
   <div style="max-width:640px;padding:24px 0 80px;">
     <a href="index.html" style="font-size:13px;color:var(--accent);">← Back to Roadworthy</a>
     <h1 style="font-family:ui-serif,Georgia,'Iowan Old Style','Palatino Linotype',serif;font-weight:500;font-size:clamp(1.8rem,4vw + 1rem,2.6rem);line-height:1.16;letter-spacing:-0.01em;margin:20px 0 8px;color:var(--text);">Roadworthy — Privacy Policy</h1>
-    <p style="font-size:14px;color:var(--text-muted);margin:0 0 32px;">Last updated: August 2026</p>
+    <p style="font-size:14px;color:var(--text-muted);margin:0 0 32px;">Last updated: December 2026</p>
 
     <p style="font-size:17px;line-height:1.7;color:var(--text);margin:0 0 32px;">Roadworthy is built around your own garage, on your own device. This policy covers what data the app handles and where it goes.</p>
 
@@ -68,6 +68,12 @@ img{max-width:100%;height:auto;display:block;}
 
     <h2 style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);margin:0 0 12px;">Garage sharing</h2>
     <p style="font-size:17px;line-height:1.7;color:var(--text);margin:0 0 32px;">If you invite someone to share a garage, the shared vehicles, maintenance history, and documents sync between your devices and theirs through Apple's CloudKit sharing, again within Apple's infrastructure, not ours. Only people you explicitly invite can see a shared garage.</p>
+
+    <h2 style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);margin:0 0 12px;">Roadworthy on the web</h2>
+    <p style="font-size:17px;line-height:1.7;color:var(--text);margin:0 0 20px;">Roadworthy on the web (<a href="https://roadworthy.canosoftware.net/web/">roadworthy.canosoftware.net/web</a>) runs in your browser. You sign in on Apple's own sign-in page, and Apple gives your browser a session for your iCloud. From then on the page reads and writes your Roadworthy data directly with Apple's CloudKit. Your vehicles, readings, and records go between your browser and Apple only. They never pass through a server of mine, and I can't see them. Roadworthy never sees your Apple Account password.</p>
+    <p style="font-size:17px;line-height:1.7;color:var(--text);margin:0 0 20px;">If you tap "Check for Recalls" on the web, your browser sends that vehicle's year, make, and model to NHTSA's public recalls API, the same request the app makes. The web version never checks on its own.</p>
+    <p style="font-size:17px;line-height:1.7;color:var(--text);margin:0 0 20px;">So it opens quickly, the page keeps a copy of your garage, any changes still waiting to reach iCloud, and your iCloud session in your browser's storage on that computer. Signing out deletes all of it. If other people use the computer, sign out when you're done.</p>
+    <p style="font-size:17px;line-height:1.7;color:var(--text);margin:0 0 32px;">The page itself is a set of static files hosted by Cloudflare. Loading it is an ordinary web request, like visiting any website. It has no cookies of its own, no analytics, and no ads.</p>
 
     <h2 style="font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);margin:0 0 12px;">Recalls</h2>
     <p style="font-size:17px;line-height:1.7;color:var(--text);margin:0 0 32px;">To check for open recalls, Roadworthy sends your vehicle's year, make, and model to the National Highway Traffic Safety Administration's public recalls API. No other information, including your VIN, is included in that request.</p>
@@ -95,7 +101,7 @@ img{max-width:100%;height:auto;display:block;}
     <div style="display:flex;align-items:center;gap:9px;">
       <img class="mark-light" src="/assets/mark.svg" alt="" width="22" height="14" style="opacity:.75;">
       <img class="mark-dark" src="/assets/mark-dark.svg" alt="" width="22" height="14" style="opacity:.75;">
-      <p style="font-size:13px;color:var(--text-muted);margin:0;">© 2026 Roadworthy · A CanoSoftware app</p>
+      <p style="font-size:13px;color:var(--text-muted);margin:0;">© 2026 Roadworthy · A CanoSoftware app · iPhone &amp; the web</p>
     </div>
     <div style="display:flex;gap:20px;">
       <a href="index.html" style="font-size:13px;color:var(--text-muted);">Back to Roadworthy</a>
