@@ -15,7 +15,7 @@ onward/               Onward marketing + privacy pages
 steward/               Steward marketing + privacy pages
 roadworthy/             Roadworthy marketing + privacy pages
 homestead/               Homestead marketing + privacy pages
-splitbook/               Splitbook marketing page (in TestFlight; no privacy page yet)
+splitbook/               Splitbook marketing + privacy pages (in TestFlight)
 
 functions/api/subscribe.js    Newsletter signup → Resend contacts
 functions/api/testflight.js   TestFlight access requests → one email to tj@canosoftware.net via Resend
@@ -184,6 +184,7 @@ URLs:
 - `canosoftware.net/steward/`, `/steward/privacy.html`
 - `canosoftware.net/roadworthy/`, `/roadworthy/privacy.html`
 - `canosoftware.net/homestead/`, `/homestead/privacy.html`
+- `canosoftware.net/splitbook/`, `/splitbook/privacy.html`
 
 ## Old Vercel URLs
 
